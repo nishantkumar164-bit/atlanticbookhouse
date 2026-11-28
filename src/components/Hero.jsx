@@ -11,7 +11,7 @@ const Hero = () => {
 
           <div className="hero-content">
             <span className="hero-eyebrow">
-              STUDIUM PRESS (INDIA) PVT. LTD.
+              ATLANTIC BOOK HOUSE
             </span>
 
             <h1>

@@ -139,7 +139,7 @@ const Publications = () => {
         <div className="catalogue-heading">
           <div>
             <span className="section-eyebrow">
-              STUDIUM PRESS LIBRARY
+              Atlantic Book HouseLIBRARY
             </span>
 
             <h2>Browse Our Books</h2>
@@ -221,7 +221,7 @@ const Publications = () => {
 
                 <div className="publication-cover">
                   <div className="cover-logo">
-                    STUDIUM PRESS
+                    Atlantic Book House
                   </div>
 
                   <div className="cover-decoration">

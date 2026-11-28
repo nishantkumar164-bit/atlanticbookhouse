@@ -19,8 +19,8 @@ const Footer = () => {
 
         <div className="footer-brand">
           <div className="footer-logo">
-            <img src="/images/logo.png" alt="Studium Press Logo" />
-            <h3>Studium Press (India) Pvt. Ltd.</h3>
+            <img src="/images/logo.png" alt="Atlantic Book HouseLogo" />
+            <h3>ATLANTIC BOOK HOUSE</h3>
           </div>
 
           <p>
@@ -89,14 +89,14 @@ const Footer = () => {
       <div className="footer-bottom">
         <div className="container footer-bottom-content">
           <p>
-            © {new Date().getFullYear()} Studium Press (India) Pvt. Ltd.
+            © {new Date().getFullYear()} Atlantic Book House.
             All rights reserved.
           </p>
 
           <div>
             <Link to="/privacy-policy">Privacy Policy</Link>
             <span>|</span>
-            <Link to="/terms">Terms of Use</Link>
+            <Link to="/terms-of-use">Terms of Use</Link>
           </div>
         </div>
       </div>

@@ -17,7 +17,7 @@ const HotSellingPage = () => {
         <div className="container">
 
           <span className="section-eyebrow">
-            STUDIUM PRESS COLLECTION
+            Atlantic Book HouseCOLLECTION
           </span>
 
           <h1>Popular Publications</h1>

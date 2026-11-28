@@ -25,7 +25,7 @@ const GlobalPresence = () => {
           <div className="accent-line"></div>
 
           <p>
-            Studium Press works towards making quality academic
+            Atlantic Book House works towards making quality academic
             publications accessible to readers across the world.
             With an international network and presence in multiple
             countries, we connect authors, researchers and readers.

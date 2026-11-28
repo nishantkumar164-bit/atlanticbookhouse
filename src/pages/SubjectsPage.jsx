@@ -69,7 +69,7 @@ const SubjectsPage = () => {
 
             <div>
               <span className="section-eyebrow">
-                STUDIUM PRESS DISCIPLINES
+                ATLANTIC BOOK HOUSE DISCIPLINES
               </span>
 
               <h2>
@@ -81,7 +81,7 @@ const SubjectsPage = () => {
               <p>
                 {selectedSubject
                   ? selectedSubject.description
-                  : "Explore our academic publishing areas and discover the disciplines covered by Studium Press."}
+                  : "Explore our academic publishing areas and discover the disciplines covered by Atlantic Book House."}
               </p>
             </div>
 

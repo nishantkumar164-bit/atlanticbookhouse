@@ -17,7 +17,7 @@ const TermsOfUse = () => {
 
           <p>
             Please read these terms before accessing or
-            using the Studium Press website.
+            using the Atlantic Book House website.
           </p>
         </div>
       </section>
@@ -34,8 +34,8 @@ const TermsOfUse = () => {
 
             <h2>1. Introduction</h2>
             <p>
-              Welcome to the website of Studium Press
-              (India) Pvt. Ltd. ("Studium Press", "we",
+              Welcome to the website of Atlantic Book House
+               ("Atlantic Book House", "we",
               "our" or "us").
             </p>
             <p>
@@ -53,7 +53,7 @@ const TermsOfUse = () => {
             <h2>2. Purpose of the Website</h2>
             <p>
               This website provides information about
-              Studium Press, our publications, academic
+              Atlantic Book House, our publications, academic
               subjects, books and publishing-related
               services.
             </p>
@@ -69,7 +69,7 @@ const TermsOfUse = () => {
               Unless otherwise stated, the website's
               design, text, graphics, logos, images,
               descriptions and other content are owned
-              by Studium Press or used with appropriate
+              by Atlantic Book Houseor used with appropriate
               permission or licence.
             </p>
             <p>
@@ -180,7 +180,7 @@ const TermsOfUse = () => {
             <h2>9. Limitation of Liability</h2>
             <p>
               To the extent permitted by applicable law,
-              Studium Press shall not be liable for
+              Atlantic Book Houseshall not be liable for
               indirect or consequential losses arising
               from the use of, or inability to use,
               this website or reliance on its general
@@ -254,7 +254,7 @@ const TermsOfUse = () => {
             </p>
 
             <div className="legal-contact">
-              <strong>Studium Press (India) Pvt. Ltd.</strong>
+              <strong>Atlantic Book House</strong>
 
               <p>
                 4578, 15/15 A, Ground Floor,

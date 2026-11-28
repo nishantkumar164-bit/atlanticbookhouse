@@ -71,21 +71,21 @@ const About = () => {
           <div className="about-intro-image">
             <img
               src="/images/company-building.jpg"
-              alt="Studium Press company"
+              alt="Atlantic Book Housecompany"
               onError={(e) => {
                 e.currentTarget.style.display = "none";
               }}
             />
             <div className="about-image-fallback">
               <BookOpen size={80} />
-              <span>STUDIUM PRESS</span>
+              <span>Atlantic Book House</span>
               <h3>Knowledge Through Publishing</h3>
             </div>
           </div>
 
           <div className="about-intro-content">
             <span className="about-eyebrow">
-              ABOUT STUDIUM PRESS
+              ABOUT ATLANTIC BOOK HOUSE
             </span>
 
             <h2 className="section-heading">
@@ -96,7 +96,7 @@ const About = () => {
             <div className="accent-line"></div>
 
             <p>
-              Studium Press (India) Pvt. Ltd. was founded
+              Atlantic Book House. was founded
               in 2008 for the publication of quality books
               in the fields of Agriculture, Veterinary Science,
               Engineering, Traditional Medicine and other
@@ -177,7 +177,7 @@ const About = () => {
             <div className="accent-line"></div>
 
             <p>
-              Since its establishment in 2008, Studium Press
+              Since its establishment in 2008, Atlantic Book House
               has focused on publishing quality academic and
               scientific books. The company has built a strong
               network of authors, editors and researchers
@@ -259,7 +259,7 @@ const About = () => {
             <div className="accent-line"></div>
 
             <p>
-              Studium Press follows a rigorous procedure
+              Atlantic Book Housefollows a rigorous procedure
               at every stage of publishing to deliver
               quality academic resources.
             </p>
@@ -303,7 +303,7 @@ const About = () => {
             <div className="accent-line"></div>
 
             <p>
-              Studium Press has developed an international
+              Atlantic Book House has developed an international
               network for publicity and distribution of
               its publications, with offices located in
               India, the USA and Ethiopia.
@@ -375,7 +375,7 @@ const About = () => {
 
             <p>
               Are you an author or researcher?
-              Connect with Studium Press and share
+              Connect with Atlantic Book House and share
               your academic work with a wider audience.
             </p>
           </div>

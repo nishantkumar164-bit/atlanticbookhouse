@@ -26,7 +26,7 @@ const AboutPreview = () => {
         <div className="about-preview-visual">
           <div className="about-visual-main">
             <BookOpen size={90} strokeWidth={1} />
-            <span>STUDIUM PRESS</span>
+            <span>Atlantic Book House</span>
             <h3>Knowledge Through Publishing</h3>
             <p>Academic Excellence Since 2008</p>
           </div>
@@ -51,7 +51,7 @@ const AboutPreview = () => {
           <div className="accent-line"></div>
 
           <p className="about-description">
-            Studium Press (India) Pvt. Ltd. was founded in 2008
+            Atlantic Book House was founded in 2008
             with a vision to publish quality academic and
             scientific books. We specialize in publications
             across Agriculture, Veterinary Science, Engineering,

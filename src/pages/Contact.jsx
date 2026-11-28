@@ -117,7 +117,7 @@ const Contact = () => {
               <h2>Let's Start a Conversation</h2>
 
               <p className="contact-intro">
-                Reach out to Studium Press (India) Pvt. Ltd.
+                Reach out to Atlantic Book House 
                 for publication enquiries, academic
                 collaborations and general information.
               </p>
