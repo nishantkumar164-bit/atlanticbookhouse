@@ -36,7 +36,6 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/publications" element={<Publications />} />
-        <Route path="/subjects" element={<SubjectsPage />} />
         <Route path="/hot-selling" element={<HotSellingPage />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
