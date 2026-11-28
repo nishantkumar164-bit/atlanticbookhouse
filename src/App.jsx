@@ -11,6 +11,8 @@ import SubjectsPage from "./pages/SubjectsPage";
 import HotSellingPage from "./pages/HotSellingPage";
 import Contact from "./pages/Contact";
 import ScrollToTop from "./components/ScrollToTop";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfUse from "./pages/TermsOfUse";
 
 import "./styles/global.css";
 
@@ -37,6 +39,8 @@ function App() {
         <Route path="/subjects" element={<SubjectsPage />} />
         <Route path="/hot-selling" element={<HotSellingPage />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-of-use" element={<TermsOfUse />} />
       </Routes>
 
       <Footer />
