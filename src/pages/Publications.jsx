@@ -3,41 +3,46 @@ import { useMemo, useState } from "react";
 import publicationsData from "../data/publications.json";
 import "../styles/Publications.css";
 
+const DEFAULT_LANGUAGE = "Hindi";
+
 const Publications = () => {
   const [search, setSearch] = useState("");
-  const [language, setLanguage] = useState("All Languages");
+  const [language, setLanguage] = useState(DEFAULT_LANGUAGE);
   const [sortOrder, setSortOrder] = useState("asc");
   const [currentPage, setCurrentPage] = useState(1);
 
   const booksPerPage = 12;
 
+  // Exclude English from the available language options
   const languages = [
     "All Languages",
-    ...publicationsData.languages,
+    ...publicationsData.languages.filter(
+      (lang) => lang !== "English"
+    ),
   ];
 
   const filteredBooks = useMemo(() => {
     let books = [...publicationsData.books];
 
+    // Show only books available in the selected language
     if (language !== "All Languages") {
       books = books.filter(
         (book) => book.translations?.[language]
       );
     }
 
+    // Search across available translated titles and authors
     if (search.trim()) {
       const query = search.toLowerCase();
 
       books = books.filter((book) => {
         const searchableContent = [
-          book.title,
-          book.author,
-          ...Object.values(book.translations || {}).flatMap(
-            (translation) => [
+          ...Object.entries(book.translations || {})
+            .filter(([lang]) => lang !== "English")
+            .flatMap(([, translation]) => [
               translation.title,
               translation.author,
-            ]
-          ),
+            ]),
         ]
           .filter(Boolean)
           .join(" ")
@@ -47,9 +52,17 @@ const Publications = () => {
       });
     }
 
+    // Sort by the currently selected language title
     books.sort((a, b) => {
-      const titleA = a.title.toLowerCase();
-      const titleB = b.title.toLowerCase();
+      const titleA = (
+        a.translations?.[language]?.title ||
+        a.title
+      ).toLowerCase();
+
+      const titleB = (
+        b.translations?.[language]?.title ||
+        b.title
+      ).toLowerCase();
 
       return sortOrder === "asc"
         ? titleA.localeCompare(titleB)
@@ -71,21 +84,11 @@ const Publications = () => {
   );
 
   const getBookTitle = (book) => {
-    if (language === "All Languages") {
-      return book.title;
-    }
-
-    return book.translations?.[language]?.title || book.title;
+    return book.translations?.[language]?.title || "";
   };
 
   const getBookAuthor = (book) => {
-    if (language === "All Languages") {
-      return book.author;
-    }
-
-    return (
-      book.translations?.[language]?.author || book.author
-    );
+    return book.translations?.[language]?.author || "";
   };
 
   const changePage = (page) => {
@@ -120,7 +123,9 @@ const Publications = () => {
             </div>
 
             <div>
-              <strong>{publicationsData.languages.length}</strong>
+              <strong>
+                {languages.length - 1}
+              </strong>
               <span>Languages</span>
             </div>
 
@@ -139,13 +144,13 @@ const Publications = () => {
         <div className="catalogue-heading">
           <div>
             <span className="section-eyebrow">
-              Atlantic Book HouseLIBRARY
+              ATLANTIC BOOK HOUSE LIBRARY
             </span>
 
             <h2>Browse Our Books</h2>
 
             <p>
-              Find publications by title, author or language.
+              Find publications by book title, author or language.
             </p>
           </div>
         </div>
@@ -244,9 +249,7 @@ const Publications = () => {
                   </p>
 
                   <div className="publication-language">
-                    {language === "All Languages"
-                      ? "English"
-                      : language}
+                    {language}
                   </div>
 
                   <a

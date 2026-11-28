@@ -55,34 +55,6 @@ const Navbar = () => {
             Publications
           </NavLink>
 
-          <div className="nav-dropdown">
-            <button
-              className="nav-link dropdown-trigger"
-              onClick={() => setSubjectsOpen(!subjectsOpen)}
-              aria-expanded={subjectsOpen}
-            >
-              Subjects <ChevronDown size={15} />
-            </button>
-
-            <div className={`dropdown-menu ${subjectsOpen ? "show" : ""}`}>
-              <Link to="/subjects" onClick={closeMenu}>
-                All Subjects
-              </Link>
-              <Link to="/subjects?category=Agriculture" onClick={closeMenu}>
-                Agriculture
-              </Link>
-              <Link to="/subjects?category=Veterinary" onClick={closeMenu}>
-                Veterinary Science
-              </Link>
-              <Link to="/subjects?category=Engineering" onClick={closeMenu}>
-                Engineering
-              </Link>
-              <Link to="/subjects?category=Pharmacy" onClick={closeMenu}>
-                Pharmacy
-              </Link>
-            </div>
-          </div>
-
           <NavLink
             to="/hot-selling"
             className={navClass}

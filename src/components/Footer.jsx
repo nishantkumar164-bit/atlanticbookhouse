@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import {
   MapPin,
   Mail,
-  Phone,
   ArrowRight
 } from "lucide-react";
 
@@ -19,7 +18,10 @@ const Footer = () => {
 
         <div className="footer-brand">
           <div className="footer-logo">
-            <img src="/images/logo.png" alt="Atlantic Book HouseLogo" />
+            <img
+              src="/images/logo.png"
+              alt="Atlantic Book House Logo"
+            />
             <h3>ATLANTIC BOOK HOUSE</h3>
           </div>
 
@@ -39,21 +41,8 @@ const Footer = () => {
           <Link to="/">Home</Link>
           <Link to="/about">About Us</Link>
           <Link to="/publications">Publications</Link>
-          <Link to="/subjects">Subjects</Link>
           <Link to="/hot-selling">Hot Selling</Link>
           <Link to="/contact">Contact Us</Link>
-        </div>
-
-        {/* SUBJECTS */}
-
-        <div className="footer-links">
-          <h4>Our Subjects</h4>
-
-          <Link to="/subjects?category=Agriculture">Agriculture</Link>
-          <Link to="/subjects?category=Veterinary%20Science">Veterinary Science</Link>
-          <Link to="/subjects?category=Engineering">Engineering</Link>
-          <Link to="/subjects?category=Traditional%20Medicine">Traditional Medicine</Link>
-          <Link to="/subjects?category=Pharmacy">Pharmacy</Link>
         </div>
 
         {/* CONTACT INFORMATION */}
@@ -72,10 +61,10 @@ const Footer = () => {
 
           <div className="footer-contact-item">
             <Mail size={18} />
-            <span>Email: atlanticbooks136@gmail.com</span>
+            <span>
+              Email: atlanticbooks136@gmail.com
+            </span>
           </div>
-
-          
 
           <Link to="/contact" className="footer-contact-link">
             Get in Touch <ArrowRight size={15} />
